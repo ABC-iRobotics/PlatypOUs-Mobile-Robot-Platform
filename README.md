@@ -94,3 +94,6 @@ For information on the web server and GUI, see the [PlatypOUs Web GUI](web/READM
 If you find any problems with building or using this repository, please open an issue on GitHub: https://github.com/ABC-iRobotics/PlatypOUs-Mobile-Robot-Platform/issues
 
 More detailed documentation is under construction, feel free to ask/suggest anything. Any feedback is greatly appreciated.
+
+## Acknowledgement
+The development of this software carried out between 2021 and August 2024 was implemented within project no. 2019-1.3.1-KK-2019-00007 (Cyber-Medical Competence Centre, KIKOK), with the support provided from the National Research, Development and Innovation Fund of Hungary, financed under the 2019-1.3.1-KK funding scheme.
